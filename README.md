@@ -6,10 +6,8 @@
 
 
 Dépôt officiel des add-ons pour **Gaming Outlaws Launcher**.  
-Official add-on repository for **Gaming Outlaws Launcher**.
 
 Ce dépôt publie des paquets installables par **Paramètres → Add-ons**, plus des modèles à copier.  
-This repository publishes packages the launcher can install from **Settings → Add-ons**, plus templates you can copy.
 
 Les adresses brutes prévues sont :
 
@@ -207,6 +205,9 @@ Les trois archives s'installent par **Installer → Archive .zip**. Elles démar
 ---
 
 ## English
+
+Official add-on repository for **Gaming Outlaws Launcher**.
+This repository publishes packages the launcher can install from **Settings → Add-ons**, plus templates you can copy.
 
 ### What the launcher does today
 
