@@ -7,7 +7,6 @@
 ---
 
 Dépôt officiel des add-ons pour **Gaming Outlaws Launcher**, installables en 1 clic depuis **Catalogue → Source → Add-ons** ou manuellement via **Paramètres → Add-ons**.  
-Official add-on repository for **Gaming Outlaws Launcher**, installable in 1 click from **Catalogue → Source → Add-ons** or manually via **Settings → Add-ons**.
 
 ---
 
@@ -157,6 +156,8 @@ api.registerHudTile({
 ---
 
 ## English
+
+Official add-on repository for **Gaming Outlaws Launcher**, installable in 1 click from **Catalogue → Source → Add-ons** or manually via **Settings → Add-ons**.
 
 ### Add-on Structure
 
