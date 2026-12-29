@@ -1,9 +1,0 @@
-{
-  "id": "starter-hardware-hud",
-  "name": "Starter hardware HUD",
-  "author": "Gaming Outlaws",
-  "version": "1.0.0",
-  "type": "extension",
-  "description": "Modèle matériel. Les tuiles GO HUD et les capteurs sont compilés dans le launcher. Cet add-on ne les enregistre pas.",
-  "entry": "index.js"
-}
