@@ -1,0 +1,9 @@
+{
+  "id": "starter-extension",
+  "name": "Starter extension",
+  "author": "Gaming Outlaws",
+  "version": "1.0.0",
+  "type": "extension",
+  "description": "Modèle : page Paramètres, tuile GO HUD et fournisseur de télémétrie.",
+  "entry": "index.js"
+}

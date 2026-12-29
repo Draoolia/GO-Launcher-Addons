@@ -1,0 +1,9 @@
+{
+  "id": "starter-catalogue",
+  "name": "Starter catalogue",
+  "author": "Gaming Outlaws",
+  "version": "1.0.0",
+  "type": "catalogue",
+  "description": "Modèle : ajoute une source dans Catalogue → Source.",
+  "entry": "index.js"
+}

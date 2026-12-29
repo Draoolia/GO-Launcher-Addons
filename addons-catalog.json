@@ -1,36 +1,32 @@
 {
   "version": 1,
-  "repository": "https://github.com/Draoolia/GO-Launcher-Addons",
   "addons": [
     {
       "id": "lossless-scaling",
       "name": "Lossless Scaling",
       "author": "Gaming Outlaws",
       "version": "1.0.0",
-      "type": "extension",
-      "description": "Fiche catalogue. Lossless Scaling est déjà dans les Paramètres du launcher. index.js n'est pas exécuté. Catalog record: use the built-in Lossless page.",
-      "entry": "index.js",
-      "download": "https://raw.githubusercontent.com/Draoolia/GO-Launcher-Addons/main/addons/lossless-scaling.zip"
+      "description": "Page Paramètres Lossless Scaling et tuile GO HUD Lossless (Off / LSFG). Le lanceur exécute les commandes déjà compilées.",
+      "download": "https://raw.githubusercontent.com/Draoolia/GO-Launcher-Addons/main/addons/lossless-scaling.zip",
+      "type": "extension"
     },
     {
       "id": "asus-rog-control",
       "name": "ASUS ROG Control",
       "author": "Gaming Outlaws",
       "version": "1.0.0",
-      "type": "extension",
-      "description": "Fiche catalogue. Le contrôle ASUS et ROG Ally est déjà dans Paramètres, Appareil ASUS. index.js n'est pas exécuté. Catalog record: use the built-in ASUS page.",
-      "entry": "index.js",
-      "download": "https://raw.githubusercontent.com/Draoolia/GO-Launcher-Addons/main/addons/asus-rog-control.zip"
+      "description": "Page appareil ASUS (Puissance, Lumières, Écran, Batterie, Système), tuiles GO HUD Mode, Battery Care, RGB et AutoTDP, et capteurs ACPI déjà mesurés par le lanceur.",
+      "download": "https://raw.githubusercontent.com/Draoolia/GO-Launcher-Addons/main/addons/asus-rog-control.zip",
+      "type": "extension"
     },
     {
       "id": "session-timer-toast",
-      "name": "Session Timer",
+      "name": "Session timer",
       "author": "Gaming Outlaws",
       "version": "1.0.0",
-      "type": "generic",
-      "description": "Fiche catalogue. Exemple de notification de session. Le launcher n'exécute pas index.js et n'expose pas showToast aux add-ons. No toast is shown.",
-      "entry": "index.js",
-      "download": "https://raw.githubusercontent.com/Draoolia/GO-Launcher-Addons/main/addons/session-timer-toast.zip"
+      "description": "Tuile GO HUD Session qui affiche la durée écoulée depuis l'activation de l'add-on.",
+      "download": "https://raw.githubusercontent.com/Draoolia/GO-Launcher-Addons/main/addons/session-timer-toast.zip",
+      "type": "extension"
     }
   ]
 }
