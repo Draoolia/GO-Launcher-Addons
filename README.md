@@ -1,4 +1,4 @@
-# Gaming Outlaws Launcher — Add-ons
+# Gaming Outlaws Launcher Add-ons
 
 # Language
 
