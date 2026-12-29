@@ -1,0 +1,9 @@
+{
+  "id": "starter-metadata",
+  "name": "Starter metadata",
+  "author": "Gaming Outlaws",
+  "version": "1.0.0",
+  "type": "metadata",
+  "description": "Modèle de type metadata. Il apparaît dans le filtre Métadonnées. Le launcher ne charge pas index.js.",
+  "entry": "index.js"
+}

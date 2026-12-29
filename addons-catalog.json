@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "repository": "https://github.com/Draoolia/GO-Launcher-Addons",
+  "addons": [
+    {
+      "id": "lossless-scaling",
+      "name": "Lossless Scaling",
+      "author": "Gaming Outlaws",
+      "version": "1.0.0",
+      "type": "extension",
+      "description": "Fiche catalogue. Lossless Scaling est déjà dans les Paramètres du launcher. index.js n'est pas exécuté. Catalog record: use the built-in Lossless page.",
+      "entry": "index.js",
+      "download": "https://raw.githubusercontent.com/Draoolia/GO-Launcher-Addons/main/addons/lossless-scaling.zip"
+    },
+    {
+      "id": "asus-rog-control",
+      "name": "ASUS ROG Control",
+      "author": "Gaming Outlaws",
+      "version": "1.0.0",
+      "type": "extension",
+      "description": "Fiche catalogue. Le contrôle ASUS et ROG Ally est déjà dans Paramètres, Appareil ASUS. index.js n'est pas exécuté. Catalog record: use the built-in ASUS page.",
+      "entry": "index.js",
+      "download": "https://raw.githubusercontent.com/Draoolia/GO-Launcher-Addons/main/addons/asus-rog-control.zip"
+    },
+    {
+      "id": "session-timer-toast",
+      "name": "Session Timer",
+      "author": "Gaming Outlaws",
+      "version": "1.0.0",
+      "type": "generic",
+      "description": "Fiche catalogue. Exemple de notification de session. Le launcher n'exécute pas index.js et n'expose pas showToast aux add-ons. No toast is shown.",
+      "entry": "index.js",
+      "download": "https://raw.githubusercontent.com/Draoolia/GO-Launcher-Addons/main/addons/session-timer-toast.zip"
+    }
+  ]
+}
