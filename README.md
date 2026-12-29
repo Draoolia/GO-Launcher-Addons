@@ -2,9 +2,8 @@
 
 # Language
 
-**[🇫🇷 Lire en Français](#-français)** • **[🇬🇧 Read in English](#-english)**
+**[🇫🇷 Lire en Français](#français)** • **[🇬🇧 Read in English](#english)**
 
----
 
 Dépôt officiel des add-ons pour **Gaming Outlaws Launcher**.  
 Official add-on repository for **Gaming Outlaws Launcher**.
