@@ -1,9 +1,0 @@
-{
-  "id": "starter-generic",
-  "name": "Starter generic",
-  "author": "Gaming Outlaws",
-  "version": "1.0.0",
-  "type": "generic",
-  "description": "Modèle à copier. Le filtre Extensions affiche les types generic et extension. index.js n'est pas exécuté.",
-  "entry": "index.js"
-}
